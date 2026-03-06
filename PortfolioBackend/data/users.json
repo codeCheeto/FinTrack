@@ -1,0 +1,123 @@
+{
+  "test@demo.com": {
+    "email": "test@demo.com",
+    "password": "pass123",
+    "holdings": [
+      {
+        "symbol": "RELIANCE",
+        "shares": 1,
+        "buyPrice": 2847.6
+      },
+      {
+        "symbol": "TCS",
+        "shares": 2,
+        "buyPrice": 3921.45
+      },
+      {
+        "symbol": "SBILIFE",
+        "shares": 7,
+        "buyPrice": 1543.7
+      }
+    ]
+  },
+  "arpan@gmail.com": {
+    "email": "arpan@gmail.com",
+    "password": "arpan1234",
+    "holdings": [
+      {
+        "symbol": "RELIANCE",
+        "shares": 2,
+        "buyPrice": 2847.6
+      }
+    ]
+  },
+  "test@example.com": {
+    "email": "test@example.com",
+    "password": "password123",
+    "holdings": []
+  },
+  "you@example.com": {
+    "email": "you@example.com",
+    "password": "1234567",
+    "holdings": []
+  },
+  "hello@world": {
+    "email": "hello@world",
+    "password": "helloworld",
+    "holdings": [
+      {
+        "symbol": "RELIANCE",
+        "shares": 1,
+        "buyPrice": 2847.6
+      }
+    ]
+  },
+  "something@somethingsomething.com": {
+    "email": "something@somethingsomething.com",
+    "password": "something",
+    "holdings": [
+      {
+        "symbol": "ADANIENT",
+        "shares": 109,
+        "buyPrice": 2453.7
+      },
+      {
+        "symbol": "TCS",
+        "shares": 1000,
+        "buyPrice": 3921.45
+      }
+    ]
+  },
+  "sankha@gmail.com": {
+    "email": "sankha@gmail.com",
+    "password": "sankha",
+    "holdings": [
+      {
+        "symbol": "RELIANCE",
+        "shares": 100,
+        "buyPrice": 2847.6
+      },
+      {
+        "symbol": "HDFCBANK",
+        "shares": 100,
+        "buyPrice": 1643.2
+      },
+      {
+        "symbol": "TCS",
+        "shares": 100,
+        "buyPrice": 3921.45
+      }
+    ]
+  },
+  "arpan@kpmg.com": {
+    "email": "arpan@kpmg.com",
+    "password": "1234",
+    "holdings": []
+  },
+  "arpan@mail.com": {
+    "email": "arpan@mail.com",
+    "password": "1234",
+    "holdings": [
+      {
+        "symbol": "RELIANCE",
+        "shares": 12,
+        "buyPrice": 2847.6
+      },
+      {
+        "symbol": "TCS",
+        "shares": 3,
+        "buyPrice": 3921.45
+      },
+      {
+        "symbol": "MARUTI",
+        "shares": 29,
+        "buyPrice": 12340
+      }
+    ]
+  },
+  "joe@mail.com": {
+    "email": "joe@mail.com",
+    "password": "456",
+    "holdings": []
+  }
+}

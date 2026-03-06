@@ -1,0 +1,302 @@
+[
+  {
+    "symbol": "RELIANCE",
+    "name": "Reliance Industries Ltd",
+    "sector": "Energy",
+    "price": 2847.6
+  },
+  {
+    "symbol": "TCS",
+    "name": "Tata Consultancy Services Ltd",
+    "sector": "IT",
+    "price": 3921.45
+  },
+  {
+    "symbol": "HDFCBANK",
+    "name": "HDFC Bank Ltd",
+    "sector": "Banking",
+    "price": 1643.2
+  },
+  {
+    "symbol": "BHARTIARTL",
+    "name": "Bharti Airtel Ltd",
+    "sector": "Telecom",
+    "price": 1738.9
+  },
+  {
+    "symbol": "ICICIBANK",
+    "name": "ICICI Bank Ltd",
+    "sector": "Banking",
+    "price": 1285.75
+  },
+  {
+    "symbol": "INFOSYS",
+    "name": "Infosys Ltd",
+    "sector": "IT",
+    "price": 1823.3
+  },
+  {
+    "symbol": "SBIN",
+    "name": "State Bank of India",
+    "sector": "Banking",
+    "price": 812.5
+  },
+  {
+    "symbol": "HINDUNILVR",
+    "name": "Hindustan Unilever Ltd",
+    "sector": "FMCG",
+    "price": 2354.1
+  },
+  {
+    "symbol": "ITC",
+    "name": "ITC Ltd",
+    "sector": "FMCG",
+    "price": 461.85
+  },
+  {
+    "symbol": "LT",
+    "name": "Larsen and Toubro Ltd",
+    "sector": "Infrastructure",
+    "price": 3672.4
+  },
+  {
+    "symbol": "BAJFINANCE",
+    "name": "Bajaj Finance Ltd",
+    "sector": "Financial Services",
+    "price": 7124.6
+  },
+  {
+    "symbol": "HCLTECH",
+    "name": "HCL Technologies Ltd",
+    "sector": "IT",
+    "price": 1712.35
+  },
+  {
+    "symbol": "MARUTI",
+    "name": "Maruti Suzuki India Ltd",
+    "sector": "Automobile",
+    "price": 12340.0
+  },
+  {
+    "symbol": "SUNPHARMA",
+    "name": "Sun Pharmaceutical Industries",
+    "sector": "Pharma",
+    "price": 1876.55
+  },
+  {
+    "symbol": "ADANIENT",
+    "name": "Adani Enterprises Ltd",
+    "sector": "Diversified",
+    "price": 2453.7
+  },
+  {
+    "symbol": "KOTAKBANK",
+    "name": "Kotak Mahindra Bank Ltd",
+    "sector": "Banking",
+    "price": 1934.25
+  },
+  {
+    "symbol": "TITAN",
+    "name": "Titan Company Ltd",
+    "sector": "Consumer Goods",
+    "price": 3287.9
+  },
+  {
+    "symbol": "ONGC",
+    "name": "Oil and Natural Gas Corporation",
+    "sector": "Energy",
+    "price": 268.45
+  },
+  {
+    "symbol": "NTPC",
+    "name": "NTPC Ltd",
+    "sector": "Power",
+    "price": 364.2
+  },
+  {
+    "symbol": "AXISBANK",
+    "name": "Axis Bank Ltd",
+    "sector": "Banking",
+    "price": 1124.8
+  },
+  {
+    "symbol": "WIPRO",
+    "name": "Wipro Ltd",
+    "sector": "IT",
+    "price": 571.3
+  },
+  {
+    "symbol": "ULTRACEMCO",
+    "name": "UltraTech Cement Ltd",
+    "sector": "Cement",
+    "price": 11245.0
+  },
+  {
+    "symbol": "ASIANPAINT",
+    "name": "Asian Paints Ltd",
+    "sector": "Consumer Goods",
+    "price": 2312.65
+  },
+  {
+    "symbol": "BAJAJFINSV",
+    "name": "Bajaj Finserv Ltd",
+    "sector": "Financial Services",
+    "price": 1623.4
+  },
+  {
+    "symbol": "POWERGRID",
+    "name": "Power Grid Corporation of India",
+    "sector": "Power",
+    "price": 321.75
+  },
+  {
+    "symbol": "MAHINDRA",
+    "name": "Mahindra and Mahindra Ltd",
+    "sector": "Automobile",
+    "price": 2876.9
+  },
+  {
+    "symbol": "NESTLEIND",
+    "name": "Nestle India Ltd",
+    "sector": "FMCG",
+    "price": 2234.5
+  },
+  {
+    "symbol": "JSWSTEEL",
+    "name": "JSW Steel Ltd",
+    "sector": "Metals",
+    "price": 978.3
+  },
+  {
+    "symbol": "TATAMOTORS",
+    "name": "Tata Motors Ltd",
+    "sector": "Automobile",
+    "price": 812.4
+  },
+  {
+    "symbol": "TECHM",
+    "name": "Tech Mahindra Ltd",
+    "sector": "IT",
+    "price": 1687.2
+  },
+  {
+    "symbol": "INDUSINDBK",
+    "name": "IndusInd Bank Ltd",
+    "sector": "Banking",
+    "price": 1023.55
+  },
+  {
+    "symbol": "TATASTEEL",
+    "name": "Tata Steel Ltd",
+    "sector": "Metals",
+    "price": 143.6
+  },
+  {
+    "symbol": "HINDALCO",
+    "name": "Hindalco Industries Ltd",
+    "sector": "Metals",
+    "price": 654.75
+  },
+  {
+    "symbol": "CIPLA",
+    "name": "Cipla Ltd",
+    "sector": "Pharma",
+    "price": 1543.2
+  },
+  {
+    "symbol": "COALINDIA",
+    "name": "Coal India Ltd",
+    "sector": "Mining",
+    "price": 453.85
+  },
+  {
+    "symbol": "DRREDDY",
+    "name": "Dr Reddys Laboratories Ltd",
+    "sector": "Pharma",
+    "price": 6723.4
+  },
+  {
+    "symbol": "GRASIM",
+    "name": "Grasim Industries Ltd",
+    "sector": "Diversified",
+    "price": 2543.6
+  },
+  {
+    "symbol": "HEROMOTOCO",
+    "name": "Hero MotoCorp Ltd",
+    "sector": "Automobile",
+    "price": 4321.75
+  },
+  {
+    "symbol": "BPCL",
+    "name": "Bharat Petroleum Corporation",
+    "sector": "Energy",
+    "price": 312.4
+  },
+  {
+    "symbol": "EICHERMOT",
+    "name": "Eicher Motors Ltd",
+    "sector": "Automobile",
+    "price": 4876.3
+  },
+  {
+    "symbol": "APOLLOHOSP",
+    "name": "Apollo Hospitals Enterprise Ltd",
+    "sector": "Healthcare",
+    "price": 6543.2
+  },
+  {
+    "symbol": "TATACONSUM",
+    "name": "Tata Consumer Products Ltd",
+    "sector": "FMCG",
+    "price": 987.45
+  },
+  {
+    "symbol": "DIVISLAB",
+    "name": "Divis Laboratories Ltd",
+    "sector": "Pharma",
+    "price": 5234.6
+  },
+  {
+    "symbol": "BRITANNIA",
+    "name": "Britannia Industries Ltd",
+    "sector": "FMCG",
+    "price": 5123.4
+  },
+  {
+    "symbol": "SHRIRAMFIN",
+    "name": "Shriram Finance Ltd",
+    "sector": "Financial Services",
+    "price": 2345.8
+  },
+  {
+    "symbol": "ADANIPORTS",
+    "name": "Adani Ports and SEZ Ltd",
+    "sector": "Infrastructure",
+    "price": 1234.6
+  },
+  {
+    "symbol": "BEL",
+    "name": "Bharat Electronics Ltd",
+    "sector": "Defence",
+    "price": 287.45
+  },
+  {
+    "symbol": "BAJAJAUTO",
+    "name": "Bajaj Auto Ltd",
+    "sector": "Automobile",
+    "price": 8976.3
+  },
+  {
+    "symbol": "TRENT",
+    "name": "Trent Ltd",
+    "sector": "Retail",
+    "price": 5678.9
+  },
+  {
+    "symbol": "SBILIFE",
+    "name": "SBI Life Insurance Company Ltd",
+    "sector": "Insurance",
+    "price": 1543.7
+  }
+]

@@ -1,0 +1,69 @@
+:root {
+  --font-base: Inter, sans-serif;
+  --color-text: #1f2937; /* slate-800 */
+  --color-bg: #f8fafc; /* slate-50 */
+  --color-primary: #4f46e5; /* indigo-600 */
+  --color-border: #e5e7eb; /* slate-200 */
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-base);
+  font-size: 14px;
+}
+
+a {
+  color: var(--color-primary);
+  text-decoration: none;
+}
+
+a:hover {
+  opacity: 0.8;
+}
+
+h1 { font-size: 32px; font-weight: 700; }
+h2 { font-size: 20px; font-weight: 600; }
+h3 { font-size: 16px; font-weight: 600; }
+
+button {
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 0.75rem; /* 12px */
+  border: 1px solid transparent;
+  cursor: pointer;
+}
+
+input, textarea, select {
+  font-family: inherit;
+  font-size: 14px;
+  border: 1px solid var(--color-border);
+  border-radius: 0.5rem;
+  padding: 0.5rem 0.75rem;
+}
+
+/* utility classes for spacing that align 8px grid */
+.p-6 { padding: 1.5rem; }
+.py-6 { padding-top: 1.5rem; padding-bottom: 1.5rem; }
+.px-6 { padding-left: 1.5rem; padding-right: 1.5rem; }
+.mt-6 { margin-top: 1.5rem; }
+.mb-6 { margin-bottom: 1.5rem; }
+.space-y-6 > * + * { margin-top: 1.5rem; }
+
+/* cards */
+.card { background-color: white; border: 1px solid var(--color-border); border-radius: 1rem; box-shadow: 0 1px 2px rgba(0,0,0,0.05); }
+
+/* remove gradients etc - kept minimal */
+
